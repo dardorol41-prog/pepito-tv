@@ -1,0 +1,815 @@
+{
+    "version":  1,
+    "actualizado":  "2026-12-19",
+    "categorias":  [
+                       {
+                           "id":  "argentina",
+                           "nombre":  "Argentina"
+                       },
+                       {
+                           "id":  "noticias",
+                           "nombre":  "Noticias"
+                       },
+                       {
+                           "id":  "cine",
+                           "nombre":  "Cine"
+                       },
+                       {
+                           "id":  "deportes",
+                           "nombre":  "Deportes"
+                       },
+                       {
+                           "id":  "cultura",
+                           "nombre":  "Cultura"
+                       },
+                       {
+                           "id":  "musica",
+                           "nombre":  "Música"
+                       },
+                       {
+                           "id":  "infantiles",
+                           "nombre":  "Infantiles"
+                       }
+                   ],
+    "canales":  [
+                    {
+                        "num":  2,
+                        "nombre":  "América TV",
+                        "cat":  "argentina",
+                        "tipo":  "yt",
+                        "canal":  "UC6NVDkuzY2exMOVFw4i9oHw",
+                        "video":  "FtXqPMM7YkA",
+                        "logo":  "https://yt3.googleusercontent.com/vIYh4fJ4FiOeD0U8sGUEUZQf3DaK-PME00Ckh7cFf4CRmC3EHopvUsjbgYKhNVkFXURSzltWYQ=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  7,
+                        "nombre":  "Canal 7 (TV Pública)",
+                        "cat":  "argentina",
+                        "tipo":  "yt",
+                        "canal":  "UCs231K71Bnu5295_x0MB5Pg",
+                        "video":  "GmGxpDJCRDI",
+                        "logo":  "https://yt3.googleusercontent.com/8p5xv5vXtatcci7BUJkLCGk0m_GaD9iQU2c9VcmvebOd1QJpr7A8yjqnEYzqGGk4_l6sCPb2-TE=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  9,
+                        "nombre":  "El Nueve",
+                        "cat":  "argentina",
+                        "tipo":  "yt",
+                        "canal":  "UCUT4NmGqjrVpKf2JyiS_bbA",
+                        "video":  "yGLVhAklLyM",
+                        "logo":  "https://yt3.googleusercontent.com/NvbzRmJuyeZp7HJC8Gly8pqzVSY36wdvhWmb0KQ36idjR-PJfoQpA13GgkWFvZ-Nd8_6xlwVFA=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  14,
+                        "nombre":  "NET TV",
+                        "cat":  "argentina",
+                        "tipo":  "hls",
+                        "url":  "https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8",
+                        "logo":  "https://i.imgur.com/IhJ0BjF.png",
+                        "fondo":  "claro"
+                    },
+                    {
+                        "num":  15,
+                        "nombre":  "Telemax",
+                        "cat":  "argentina",
+                        "tipo":  "hls",
+                        "url":  "https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8",
+                        "logo":  "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Telemax_Argentina_%282018%29.png/960px-Telemax_Argentina_%282018%29.png",
+                        "fondo":  "claro"
+                    },
+                    {
+                        "num":  16,
+                        "nombre":  "Eco TV",
+                        "cat":  "argentina",
+                        "tipo":  "hls",
+                        "url":  "https://stream.arcast.com.ar/ecotv/ngrp:ecotv_all/playlist.m3u8",
+                        "logo":  "https://i.imgur.com/V2ldYVd.jpg"
+                    },
+                    {
+                        "num":  17,
+                        "nombre":  "Caras TV",
+                        "cat":  "argentina",
+                        "tipo":  "hls",
+                        "url":  "https://unlimited1-us.dps.live/carastv/carastv.smil/playlist.m3u8",
+                        "logo":  "https://i.imgur.com/7dl4yQY.jpeg"
+                    },
+                    {
+                        "num":  18,
+                        "nombre":  "Canal 7 Neuquén",
+                        "cat":  "argentina",
+                        "tipo":  "hls",
+                        "url":  "https://stream.arcast.com.ar/c7nq/ngrp:c7nq_all/playlist.m3u8",
+                        "logo":  "https://i.ibb.co/BrvQsWm/C7neuquenlogo2023.png",
+                        "fondo":  "claro"
+                    },
+                    {
+                        "num":  19,
+                        "nombre":  "RTN Neuquén",
+                        "cat":  "argentina",
+                        "tipo":  "hls",
+                        "url":  "https://media.neuquen.gov.ar/rtn/television/playlist.m3u8",
+                        "logo":  "https://i.imgur.com/HXBLozl.png"
+                    },
+                    {
+                        "num":  20,
+                        "nombre":  "El Doce Córdoba",
+                        "cat":  "argentina",
+                        "tipo":  "yt",
+                        "canal":  "UCiaePeoCqpU8hBHiNrgkzrA",
+                        "video":  "nndzeKDSjuc",
+                        "logo":  "https://yt3.googleusercontent.com/ytc/AIdro_lFnSQTmKaiuNQ1PgUs7uUYgV0bjx0wc0CtYEZRbYbc8w=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  21,
+                        "nombre":  "Canal 10 Córdoba",
+                        "cat":  "argentina",
+                        "tipo":  "yt",
+                        "canal":  "UCUzonpa3XKurQVycdMY70XQ",
+                        "video":  "Xual13zWi3g",
+                        "logo":  "https://yt3.googleusercontent.com/g2tQ7I63RPt8JmAGsv39aRrXzyH75XivC2dAd0HiJwz_UPHlHDGhEceXtxTyNop1GK0eleYU=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  22,
+                        "nombre":  "El Siete Mendoza",
+                        "cat":  "argentina",
+                        "tipo":  "yt",
+                        "canal":  "UC64ZNqX0FQHabP8iIkmnR3A",
+                        "video":  "Vh8xmLBJtR8",
+                        "logo":  "https://yt3.googleusercontent.com/rb2RIZEJgafAjjJgSgfz9xsi9SH311amSYRLysHW-qBTFLyaPrijcoDLdqQR609DY_G_g-Ia8LU=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  23,
+                        "nombre":  "Aire de Santa Fe",
+                        "cat":  "argentina",
+                        "tipo":  "hls",
+                        "url":  "https://mdstrm.com/live-stream-playlist/6931a0eb06778645348008e0.m3u8",
+                        "logo":  "https://files.catbox.moe/9tm8wx.png"
+                    },
+                    {
+                        "num":  24,
+                        "nombre":  "TV Pública Fueguina",
+                        "cat":  "argentina",
+                        "tipo":  "hls",
+                        "url":  "https://nd106.republicaservers.com/hls/c8094/index.m3u8",
+                        "logo":  "https://i.imgur.com/4dUvFqa.png"
+                    },
+                    {
+                        "num":  25,
+                        "nombre":  "Canal Rural",
+                        "cat":  "argentina",
+                        "tipo":  "yt",
+                        "canal":  "UCPumJ2ayrr-JDsA9JDCUDDQ",
+                        "video":  "w78Zr0J-dIs",
+                        "logo":  "https://yt3.googleusercontent.com/3B05WqW7DRkr0OVmIvS9KfMSN9yGZAM5L0N6_iIBNOoCnbv8Vk9MNcesPM1t9CVotFjtAwLycA=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  30,
+                        "nombre":  "TN",
+                        "cat":  "noticias",
+                        "tipo":  "yt",
+                        "canal":  "UCj6PcyLvpnIRT_2W_mwa9Aw",
+                        "video":  "cb12KmMMDJA",
+                        "logo":  "https://yt3.googleusercontent.com/OL0n5KS1Yw3200B8OhLyq6Qa_g-aNGhJcuhNQJ2Ym3Ykan1Bptx1_yJrClMlMedhLR_W4cvoOw=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  31,
+                        "nombre":  "LN+",
+                        "cat":  "noticias",
+                        "tipo":  "yt",
+                        "canal":  "UCba3hpU7EFBSk817y9qZkiA",
+                        "video":  "FEWZjXJ7M0c",
+                        "logo":  "https://yt3.googleusercontent.com/k9aRM8272xuCmMRcrXKVpoa1lmDIIFFx2OUc6X7l_SoAnfdChpW6v5ypj6xQsp_GaKK5tiWlbw=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  32,
+                        "nombre":  "C5N",
+                        "cat":  "noticias",
+                        "tipo":  "yt",
+                        "canal":  "UCFgk2Q2mVO1BklRQhSv6p0w",
+                        "video":  "rZtTUCxpPuI",
+                        "logo":  "https://yt3.googleusercontent.com/7QkaSvA_Ij8ZALF9ls3xJowyTIuXIi19wQQAj4pHkEaZ--6gDEJ8Heu6ywfUKPD6cuG20W1L7I0=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  33,
+                        "nombre":  "A24",
+                        "cat":  "noticias",
+                        "tipo":  "yt",
+                        "canal":  "UCR9120YBAqMfntqgRTKmkjQ",
+                        "video":  "ArKbAx1K-2U",
+                        "logo":  "https://yt3.googleusercontent.com/77_qrFDUHw1VsCLcxQARuavMIcDxWLC82ng2BLPVC_ZT7cwRI0u1oueNPeqxbBKXpJ6GRkGo=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  34,
+                        "nombre":  "Crónica TV",
+                        "cat":  "noticias",
+                        "tipo":  "yt",
+                        "canal":  "UCT7KFGv6s2a-rh2Jq8ZdM1g",
+                        "video":  "hw4uHyct4vg",
+                        "logo":  "https://yt3.googleusercontent.com/EGyrGJo_3mJxohmZxkP0Ksma9r1J1fU1ORZkGkwJkGJKRyeu6aHTD_Zi-4AodbD0hLRnTzoCWA=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  35,
+                        "nombre":  "Canal 26",
+                        "cat":  "noticias",
+                        "tipo":  "hls",
+                        "url":  "https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8",
+                        "logo":  "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Canal_26_logo_%282022%29.svg/500px-Canal_26_logo_%282022%29.svg.png"
+                    },
+                    {
+                        "num":  36,
+                        "nombre":  "Argentina/12",
+                        "cat":  "noticias",
+                        "tipo":  "yt",
+                        "canal":  "UC1bBjOZieJWHbsFA0LwjjJA",
+                        "video":  "21UP3XoRIBU",
+                        "logo":  "https://yt3.googleusercontent.com/JvpV3RlN5wslATXeL3mlLNiCymVaErvXWsig-Gy6COKSH9N5Ujc8pDJaKlPxxqfeRNWa4OSXdw=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  37,
+                        "nombre":  "DW Español",
+                        "cat":  "noticias",
+                        "tipo":  "yt",
+                        "canal":  "UCT4Jg8h03dD0iN3Pb5L0PMA",
+                        "video":  "yZh3xsFqCt8",
+                        "logo":  "https://yt3.googleusercontent.com/TOHGshxAMW2Meq-N9EWB3T71en-ziaWoiFYWcjrhxQpOW4Wog3HwrAjDZIeCvj1q9VLPt_YsCA=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  38,
+                        "nombre":  "France 24 Español",
+                        "cat":  "noticias",
+                        "tipo":  "yt",
+                        "canal":  "UCUdOoVWuWmgo1wByzcsyKDQ",
+                        "video":  "zTv0hCakAhg",
+                        "logo":  "https://yt3.googleusercontent.com/ytc/AIdro_kzqAgL2TukPL1ijpuPdoOgU75Av9cdQVf0mahAZSySyA=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  39,
+                        "nombre":  "CNN en Español",
+                        "cat":  "noticias",
+                        "tipo":  "yt",
+                        "canal":  "UC_lEiu6917IJz03TnntWUaQ",
+                        "video":  "Qr61waJ6AZg",
+                        "logo":  "https://yt3.googleusercontent.com/qJilPlEd7fVYRubTX0mCPq1zIi9ackBZX3klGEXycg4juHDFAsV7Xc2D_pY43Jii-vUM-d7Ycw=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  40,
+                        "nombre":  "Euronews",
+                        "cat":  "noticias",
+                        "tipo":  "yt",
+                        "canal":  "UCyoGb3SMlTlB8CLGVH4c8Rw",
+                        "video":  "O9mOtdZ-nSk",
+                        "logo":  "https://yt3.googleusercontent.com/i9_e34m-ObKpqCshARRsxhTA2wFPE-Ct0ZHg_HTWg0TrD27sTGZ9Vi25zDF0PsBwVKtyhkYvnQ=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  41,
+                        "nombre":  "RTVE 24 Horas",
+                        "cat":  "noticias",
+                        "tipo":  "yt",
+                        "canal":  "UC7QZIf0dta-XPXsp9Hv4dTw",
+                        "video":  "b4tE5aKhtlg",
+                        "logo":  "https://yt3.googleusercontent.com/ytc/AIdro_kbUogYAMt4zNR7yq8JAh5DfwnDLaFhXqPOVzjXwWjJBm4=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  50,
+                        "nombre":  "Runtime",
+                        "cat":  "cine",
+                        "tipo":  "yt",
+                        "canal":  "UC9siLvJBvmESA3zNS9Jnxbw",
+                        "video":  "oR3zVZsUR5g",
+                        "logo":  "https://yt3.googleusercontent.com/P8cyFHqycwASTh4ByvxO3Bn4oEC6ZsDiooBkjTY_rj_sVLIABGTrgaB3wdqqfdGH0doUnzq1rw=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  51,
+                        "nombre":  "Suspenso",
+                        "cat":  "cine",
+                        "tipo":  "yt",
+                        "canal":  "UCkw_YisZMwl8OZ8ADL1ZazA",
+                        "video":  "oxX_new26jw",
+                        "logo":  "https://yt3.googleusercontent.com/qb2bOE5I_bFHqByYCVwSNVbQOqeDZvlUyj1vsPQbsudfQvX_7J9oYq4KruJcv1cMq6-3wXO3dQ=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  52,
+                        "nombre":  "Romance",
+                        "cat":  "cine",
+                        "tipo":  "yt",
+                        "canal":  "UCcLzwVXQXSFlWYzhnYTaWqw",
+                        "video":  "x_VzAPQuzFQ",
+                        "logo":  "https://yt3.googleusercontent.com/-R_SypAN563gM8akptanGnxjhrDagBOrPDTccmqEMirvM6YVSGksZqT0k-uY_G15dtOdPweyWA=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  53,
+                        "nombre":  "Cine Clásico",
+                        "cat":  "cine",
+                        "tipo":  "yt",
+                        "canal":  "UCAqeFUtS960I5aG-_why9dA",
+                        "video":  "ybHhegJfV-k",
+                        "logo":  "https://yt3.googleusercontent.com/6uJtGUQHlVO4e6hZCdhdWOfracPxmwEdq5mTCTqJT7lyszs7ku03jMK8sLp2EigixAfrAzAIiQ=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  54,
+                        "nombre":  "Cine Mexicano",
+                        "cat":  "cine",
+                        "tipo":  "yt",
+                        "canal":  "UCVfDJV9G7Rbfo7dJRIKKanw",
+                        "video":  "TzuYp3MmtWk",
+                        "logo":  "https://yt3.googleusercontent.com/ytc/AIdro_mcGpS9xLOu3B4xGthAiPJueTCznm5puuwyhk6g1Gl71XM=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  55,
+                        "nombre":  "El Archivo",
+                        "cat":  "cine",
+                        "tipo":  "yt",
+                        "canal":  "UC06Pc7pC4hFgUFLWelYEBEQ",
+                        "video":  "MrCLmaoU04M",
+                        "logo":  "https://yt3.googleusercontent.com/J1eu6Wbzbko_t-TIcIk3MfqFcbFrD1YyzZfbpAtQBxMrl4NnXSdoorehOgENMGbcZUSdr5uu1g=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  64,
+                        "nombre":  "Adrenalina Pura",
+                        "cat":  "cine",
+                        "tipo":  "yt",
+                        "canal":  "UCzmWjMOI7_ycJ3JFAXSrM7A",
+                        "video":  "Jq79-2OFAAw",
+                        "logo":  "https://yt3.googleusercontent.com/COUgarehzfPmURVGLt9rGrILOBBD-bEWfkrdN4Md22C8NsuqWTZw3I9Ig2V9rCoPTMa33co58w=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  56,
+                        "nombre":  "BOM Cine",
+                        "cat":  "cine",
+                        "tipo":  "hls",
+                        "url":  "https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8",
+                        "logo":  "https://bomcine.com/img/ico/logo-bom-negro.svg",
+                        "fondo":  "claro"
+                    },
+                    {
+                        "num":  57,
+                        "nombre":  "Squirrel",
+                        "cat":  "cine",
+                        "tipo":  "hls",
+                        "url":  "https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8",
+                        "logo":  "https://i.imgur.com/9y8VcBr.png"
+                    },
+                    {
+                        "num":  58,
+                        "nombre":  "Squirrel 2",
+                        "cat":  "cine",
+                        "tipo":  "hls",
+                        "url":  "https://squirrel.cdn.plenitas.pro/squirreldos/hls/master.m3u8",
+                        "logo":  "https://i.imgur.com/BDv4ubA.png"
+                    },
+                    {
+                        "num":  59,
+                        "nombre":  "Cine Western",
+                        "cat":  "cine",
+                        "tipo":  "hls",
+                        "url":  "https://d2nq34q0i1r3la.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-awohw8g217ho8/CineWestern_ES.m3u8",
+                        "logo":  "https://i.imgur.com/2UROzSc.png",
+                        "fondo":  "claro"
+                    },
+                    {
+                        "num":  60,
+                        "nombre":  "Cine Friki",
+                        "cat":  "cine",
+                        "tipo":  "hls",
+                        "url":  "https://d2mr4fu91mjx9m.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rb0tx75ojbc5u/CineFriki_ES.m3u8",
+                        "logo":  "https://i.imgur.com/b3Ospym.png"
+                    },
+                    {
+                        "num":  61,
+                        "nombre":  "Popcorn Central",
+                        "cat":  "cine",
+                        "tipo":  "hls",
+                        "url":  "https://oly-ftvpc.otteravision.com/oly/ftvpc/ftvpc.m3u8",
+                        "logo":  "https://i.imgur.com/ULGVjyC.png"
+                    },
+                    {
+                        "num":  62,
+                        "nombre":  "Bonanza (Shout! Studios)",
+                        "cat":  "cine",
+                        "tipo":  "yt",
+                        "canal":  "UCpHaAKu74UHvcYCi2g_PvBQ",
+                        "video":  "yZ9q_XdtT_M",
+                        "logo":  "https://yt3.googleusercontent.com/CEjwpwEVr7qyZMTGRf7uSfxTLPYPhOLDJKJsjG8yIy6J5mFHot04yOY_yuN8_vP-xxr7gqyREg=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  63,
+                        "nombre":  "El Chavo del 8",
+                        "cat":  "cine",
+                        "tipo":  "yt",
+                        "canal":  "UCh5MQwi8K56I453DeQ3erDw",
+                        "video":  "fy_fYd3ZwPE",
+                        "logo":  "https://yt3.googleusercontent.com/R3qnM27ndE-PmTCDmsYbQgJXipnySuBR25ynL-HPKzz6KFtm44qzQ886uwXmLNt_d0S9ErLvGvI=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  70,
+                        "nombre":  "TyC Sports",
+                        "cat":  "deportes",
+                        "tipo":  "yt",
+                        "canal":  "UC72ZaBKI-Bo5fjmWEYonhJw",
+                        "video":  "iVXXflTA8qU",
+                        "logo":  "https://yt3.googleusercontent.com/VkAgCIDmeBeTHRQhvzF4Pfqu-JbLy2WWvcwBB_qVwhKp-I30toccvyxlGJlbFpcJscwCQ1HwAg=s300-c-k-c0x00ffffff-no-rj",
+                        "nota":  "transmite gratis solo algunos partidos y programas. Ahora no hay nada en vivo."
+                    },
+                    {
+                        "num":  71,
+                        "nombre":  "Radio La Red",
+                        "cat":  "deportes",
+                        "tipo":  "yt",
+                        "canal":  "UCs1U5lRXvUJHn0CgXI6oXAw",
+                        "video":  "1oDRHCaKh4U",
+                        "logo":  "https://yt3.googleusercontent.com/DD0e853lpi0sTbSzgpG9MXH42a4z4xz6L5RRjeJ5Ci1y8fPNTSa7n1Q-SJXir_vfyGNTmYQZ=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  72,
+                        "nombre":  "FIFA+",
+                        "cat":  "deportes",
+                        "tipo":  "hls",
+                        "url":  "https://6c849fb3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctbXhfRklGQVBsdXNTcGFuaXNoLTFfSExT/playlist.m3u8",
+                        "logo":  "https://upload.wikimedia.org/wikipedia/commons/9/9c/FIFA%2B_%282025%29.svg"
+                    },
+                    {
+                        "num":  73,
+                        "nombre":  "Real Madrid TV",
+                        "cat":  "deportes",
+                        "tipo":  "hls",
+                        "url":  "https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8",
+                        "logo":  "https://i.imgur.com/5pMo7dL.png",
+                        "fondo":  "claro"
+                    },
+                    {
+                        "num":  74,
+                        "nombre":  "beIN Sports Xtra",
+                        "cat":  "deportes",
+                        "tipo":  "hls",
+                        "url":  "https://bein-esp-xumo.amagi.tv/playlist.m3u8",
+                        "logo":  "https://i.imgur.com/V562tpO.png"
+                    },
+                    {
+                        "num":  75,
+                        "nombre":  "Canal Showsport",
+                        "cat":  "deportes",
+                        "tipo":  "hls",
+                        "url":  "https://livestream.lumpentv.com.ar/hls/lumpen.m3u8",
+                        "logo":  "https://i.imgur.com/0L9tW3Z.png"
+                    },
+                    {
+                        "num":  76,
+                        "nombre":  "Garage TV",
+                        "cat":  "deportes",
+                        "tipo":  "hls",
+                        "url":  "https://stream1.sersat.com/hls/garagetv.m3u8",
+                        "logo":  "https://i.imgur.com/FqFxog1.png"
+                    },
+                    {
+                        "num":  77,
+                        "nombre":  "Nautical Channel",
+                        "cat":  "deportes",
+                        "tipo":  "hls",
+                        "url":  "https://squirrel.cdn.plenitas.pro/nautical-es/hls/master.m3u8",
+                        "logo":  "https://i.imgur.com/2ByDyzL.png",
+                        "fondo":  "claro"
+                    },
+                    {
+                        "num":  80,
+                        "nombre":  "Nat Geo en Español",
+                        "cat":  "cultura",
+                        "tipo":  "yt",
+                        "canal":  "UCKVtMu6QLSEA528Li51ndPQ",
+                        "video":  "EYDd5U7fQXQ",
+                        "logo":  "https://yt3.googleusercontent.com/KN4pLsXQGXi6I45Y1DEUGEiiU17Mb-LS0RE5-zjYFqcW6z4g1ANpdBtN_rpWOus7YXJDkTMeOQ=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  81,
+                        "nombre":  "Love Nature",
+                        "cat":  "cultura",
+                        "tipo":  "yt",
+                        "canal":  "UCRHkMm2Abjm0LI0oIY5FkXg",
+                        "video":  "7iSlC_1wOVQ",
+                        "logo":  "https://yt3.googleusercontent.com/ghCNUD0AkoQx3dlys3micAPg72urRlbvYu98GSBtY5ImdZzx-Nutuf4UILM5AlH54k1VDmfvpGI=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  82,
+                        "nombre":  "Señal Colombia",
+                        "cat":  "cultura",
+                        "tipo":  "hls",
+                        "url":  "https://streaming.rtvc.gov.co/TV_Senal_Colombia_live/smil:live.smil/playlist.m3u8",
+                        "logo":  "https://i.imgur.com/Y9x16vl.png",
+                        "fondo":  "claro"
+                    },
+                    {
+                        "num":  83,
+                        "nombre":  "13C Cultura",
+                        "cat":  "cultura",
+                        "tipo":  "hls",
+                        "url":  "https://origin.dpsgo.com/ssai/event/GI-9cp_bT8KcerLpZwkuhw/master.m3u8",
+                        "logo":  ""
+                    },
+                    {
+                        "num":  84,
+                        "nombre":  "UCV TV",
+                        "cat":  "cultura",
+                        "tipo":  "hls",
+                        "url":  "https://unlimited2-cl-isp.dps.live/ucvtv2/ucvtv2.smil/playlist.m3u8",
+                        "logo":  ""
+                    },
+                    {
+                        "num":  85,
+                        "nombre":  "Canal Universidad",
+                        "cat":  "cultura",
+                        "tipo":  "hls",
+                        "url":  "https://videostream.shockmedia.com.ar/hls/canaluniversidadmdp/canaluniversidadmdp.m3u8",
+                        "logo":  "https://files.catbox.moe/n1b27y.png",
+                        "fondo":  "claro"
+                    },
+                    {
+                        "num":  86,
+                        "nombre":  "NASA: la Tierra en vivo",
+                        "cat":  "cultura",
+                        "tipo":  "yt",
+                        "canal":  "UCLA_DiR1FfKNvjuUpBHmylQ",
+                        "video":  "-7rurBIgjgw",
+                        "logo":  "https://yt3.googleusercontent.com/eIf5fNPcIcj9ig-wZBeq4stFy1lgjWTW1nLT5dYlFkHZprZ03QBiMcbpwNMB6XSBjrSFGtAGQg=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  87,
+                        "nombre":  "Crimen e Investigación",
+                        "cat":  "cultura",
+                        "tipo":  "yt",
+                        "canal":  "UCU9X20mRkgGlnS6orKsX6eg",
+                        "video":  "lgbpNlZtWSU",
+                        "logo":  "https://yt3.googleusercontent.com/qXEYqtSW-UsCpwcuWx4E7feszHqy-TzKqJuurkHrr4JWHW9IB59Mx-yk38em3_8voE_ALooW=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  90,
+                        "nombre":  "Quiero Música",
+                        "cat":  "musica",
+                        "tipo":  "yt",
+                        "canal":  "UC_-fqnv3Rp8k9VJ06_aDIHg",
+                        "video":  "vGNglKWqwcQ",
+                        "logo":  "https://yt3.googleusercontent.com/CvemCtPyPtS-azxYv1iKmrmRUSE-vf4zilXVLjAUNIansCZw680yEk-SIp6k-xv8n7lBVmRjwQ=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  91,
+                        "nombre":  "Mega 98.3",
+                        "cat":  "musica",
+                        "tipo":  "yt",
+                        "canal":  "UCtloZ7xFNO9O114pkoV9a5g",
+                        "video":  "MGSqMTMpDgw",
+                        "logo":  "https://yt3.googleusercontent.com/sDg6qQ96ebRV9fyJs77ICypi-YYlT8_tc8S54v4P_1pyUK_f71nHkaBkBxy-v5S5JmmibuB1Tw=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  92,
+                        "nombre":  "Vale 97.5",
+                        "cat":  "musica",
+                        "tipo":  "yt",
+                        "canal":  "UC1Oa7gHuqzGHB90FPb0ssPA",
+                        "video":  "5gwXlfuBNHg",
+                        "logo":  "https://yt3.googleusercontent.com/dSUIajC33WGJo_HwI-31JOOAbGoEJLePAJ94FQyPNRtGclj5ASHMxVJ0DhaV8SAmYHrRqpaAEA=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  93,
+                        "nombre":  "Pop 101.5",
+                        "cat":  "musica",
+                        "tipo":  "yt",
+                        "canal":  "UCtc_WjDRwCrZSEq2WEwD7XQ",
+                        "video":  "B3UccrSiWms",
+                        "logo":  "https://yt3.googleusercontent.com/Q9zdD-nhBZ0RnSc42_E4CHScE-ChvMTlzFwO2UWSY3ZAfZD9WhDwvb4hnaz_HlzgSonBWvkB=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  94,
+                        "nombre":  "La 100",
+                        "cat":  "musica",
+                        "tipo":  "hls",
+                        "url":  "https://mdstrm.com/live-stream-playlist/68b74fd1d6512526f1f7c75a.m3u8",
+                        "logo":  "https://cloudfront-us-east-1.images.arcpublishing.com/radiomitre/CZJMM4BJVRFANO4VGMMYWSTEVE.png"
+                    },
+                    {
+                        "num":  95,
+                        "nombre":  "LN Más Música 104.9",
+                        "cat":  "musica",
+                        "tipo":  "yt",
+                        "canal":  "UCwFdmeWekV3uGthAJENUu7A",
+                        "video":  "uhRG_TsR8wk",
+                        "logo":  "https://yt3.googleusercontent.com/xZdXcBSxDo6gS2B77AYY7OMVkLuFchlD4T8pbcbH3Tlj0NFly25VlvzDRtRwOoIdPPZLKwk9nEM=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  96,
+                        "nombre":  "La Popu",
+                        "cat":  "musica",
+                        "tipo":  "yt",
+                        "canal":  "UCNxohbqfDp8YxW_Mji2XMHA",
+                        "video":  "k9bMyNGsmhU",
+                        "logo":  "https://yt3.googleusercontent.com/WNBJ0qe6fMQhNhuDdL7Rn2MmKTzaAjCtZ4bAOzhWziuNNloQF5A-fjJLqlLN-W8ZfyG-2LNd=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  97,
+                        "nombre":  "Sol Música",
+                        "cat":  "musica",
+                        "tipo":  "hls",
+                        "url":  "https://d2glyu450vvghm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-21u4g5cjglv02/sm.m3u8",
+                        "logo":  "https://i.imgur.com/rbJrmPw.png"
+                    },
+                    {
+                        "num":  98,
+                        "nombre":  "Total Music 80s",
+                        "cat":  "musica",
+                        "tipo":  "hls",
+                        "url":  "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8",
+                        "logo":  "https://static.elektamedia.com/ch/tmc_80s.png"
+                    },
+                    {
+                        "num":  99,
+                        "nombre":  "Total Music Conciertos",
+                        "cat":  "musica",
+                        "tipo":  "hls",
+                        "url":  "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_Concerts/SA_LIVE_hls_enc/master.m3u8",
+                        "logo":  "https://static.elektamedia.com/ch/tmc_concerts.png"
+                    },
+                    {
+                        "num":  100,
+                        "nombre":  "Stingray Classica",
+                        "cat":  "musica",
+                        "tipo":  "hls",
+                        "url":  "https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/master.m3u8",
+                        "logo":  "https://i.imgur.com/nh1k5RC.png"
+                    },
+                    {
+                        "num":  101,
+                        "nombre":  "Cumbia (Montevideo Music)",
+                        "cat":  "musica",
+                        "tipo":  "yt",
+                        "canal":  "UCKJTZ-XqjoGz8hwwq1vz7WQ",
+                        "video":  "GQj_bdJF1HQ",
+                        "logo":  "https://yt3.googleusercontent.com/ytc/AIdro_mBjNcxhJMGiHx9YBJ1H8XC6VU_k34y1VkeddGgoHyX9XM=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  102,
+                        "nombre":  "Lofi Girl",
+                        "cat":  "musica",
+                        "tipo":  "yt",
+                        "canal":  "UCSJ4gkVC6NrvII8umztf0Ow",
+                        "video":  "rFZHOHl-L8A",
+                        "logo":  "https://yt3.googleusercontent.com/REcZL_LGu0DaDaC-G7VIbN0uE_5l-i_dw6ZvOETRnY3pRhUmfkOq6C1MLephPZkV4VSzQAhEi_4=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  110,
+                        "nombre":  "El Reino Infantil",
+                        "cat":  "infantiles",
+                        "tipo":  "yt",
+                        "canal":  "UCIvZt-Vuvk9MuCWxiSQyyuw",
+                        "video":  "CKXeTrrK1EI",
+                        "logo":  "https://yt3.googleusercontent.com/UB6qmpFHlvFRY23nCpLxV8vuqEiV-Fkznt4qHIQpVC99QIqhs2Vh-_NrYZK2G_vQPm42FwxujA=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  111,
+                        "nombre":  "El Reino Series",
+                        "cat":  "infantiles",
+                        "tipo":  "yt",
+                        "canal":  "UC4shzxpZgQeg_8-l-PJetJQ",
+                        "video":  "y06UU_6NeDE",
+                        "logo":  "https://yt3.googleusercontent.com/jpzbXpgDUaDEYsuvPWMQ_BxQ7vS4aL6VX_ikssBbwTPMmT1qEQdQ6cwj0w4hfxeWmlwb42m8IPo=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  112,
+                        "nombre":  "Plim Plim",
+                        "cat":  "infantiles",
+                        "tipo":  "yt",
+                        "canal":  "UCYQo8CdhXD22qfwUBUw591Q",
+                        "video":  "11IHO7e7DFg",
+                        "logo":  "https://yt3.googleusercontent.com/5RQzT75z9b1jCIDYpUos-L3QPybzhgznEKL6ixFx63LqqW3TUJRfxFNHZCEC0K1dsnPPbTz1hfE=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  113,
+                        "nombre":  "Cartoon Network",
+                        "cat":  "infantiles",
+                        "tipo":  "yt",
+                        "canal":  "UCQySZQ6rrgJXRuonMwIIGMA",
+                        "video":  "o7wdNBEpI3g",
+                        "logo":  "https://yt3.googleusercontent.com/_OQKIOy0WrVGU5Y-8ePogVqWn6l3JpwaEESNXOKEm-ZNhpwtoMqITIpREdsS3ssGzSr-IoOIBg=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  114,
+                        "nombre":  "WB Kids Latino",
+                        "cat":  "infantiles",
+                        "tipo":  "yt",
+                        "canal":  "UCtW5GPO_DZon6zVAuinvwxA",
+                        "video":  "XaZNGRYlewg",
+                        "logo":  "https://yt3.googleusercontent.com/7p5v3VOAMjFKxxtcSri6Dz77EMz17GEmdpTtMJA_zYNgpLeGK8MrdUZmt4hoRPvXJEGwlyU0=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  115,
+                        "nombre":  "Nickelodeon",
+                        "cat":  "infantiles",
+                        "tipo":  "yt",
+                        "canal":  "UCNeq3Obf4zOv5rhORI8Vz5g",
+                        "video":  "3YihV-WbXT0",
+                        "logo":  "https://yt3.googleusercontent.com/TkRcvDMDc-jWlHshfP4EhMRHmCrtd8m07AJU8sB6aEOv4Sz7ejJAYs9a8X8qO0HWpUjxra6XcQ=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  116,
+                        "nombre":  "Bluey",
+                        "cat":  "infantiles",
+                        "tipo":  "yt",
+                        "canal":  "UCYvpkMpzo1S_rmcj2Axmbig",
+                        "video":  "a0I5Ug69HIE",
+                        "logo":  "https://yt3.googleusercontent.com/Ku_clF4g5U7V9KhoFNuCq6HIAa0-eY9y38pqHAhL7knLtij6C1YOjSEvFH-3VS-0DQGf9pmP=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  117,
+                        "nombre":  "Pocoyó",
+                        "cat":  "infantiles",
+                        "tipo":  "yt",
+                        "canal":  "UCsgF-BQ-ZotYbLA6QeJuRVw",
+                        "video":  "4vjq8_m1Eag",
+                        "logo":  "https://yt3.googleusercontent.com/LL0ARhFDfKQbJsfjC9w9Fnk6gfInNrL2MuRwcnqqPxI_Yc7B_RJ6zBl4qB1gDHjxnO_8UYQU=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  118,
+                        "nombre":  "Masha y el Oso",
+                        "cat":  "infantiles",
+                        "tipo":  "yt",
+                        "canal":  "UCuSo4gcgxJRf4Bzu43wwVyg",
+                        "video":  "8ZTe5n_SFfg",
+                        "logo":  "https://yt3.googleusercontent.com/cCtQAXLztIxcuatHLeuQjWP-6ygTxjWpLDCYmBWj8bcj6BCoEXtnjGHdNb0WYj2Bi7eGwU_R=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  119,
+                        "nombre":  "PAW Patrol",
+                        "cat":  "infantiles",
+                        "tipo":  "yt",
+                        "canal":  "UCJNBZaQWMIHACqvHT_k2cWw",
+                        "video":  "AV4Mwx6WicI",
+                        "logo":  "https://yt3.googleusercontent.com/s6DXurFwW1WH0az7ps0h6iAB_8guSIdQ_o_9zCK7WXFqP41uoUzKAt85loHuwVGtN8zD_lwY=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  120,
+                        "nombre":  "Disney Junior España",
+                        "cat":  "infantiles",
+                        "tipo":  "yt",
+                        "canal":  "UCx5qQgFaVBfJJaw5hbE_MrA",
+                        "video":  "047tQSdtKxE",
+                        "logo":  "https://yt3.googleusercontent.com/8-JCNunEc1syrW24OPYjUtuJHxUvu0xEjU0LSb6D_Zt2X63DkxniSzBoGnrIp2VqC_33uBRfKjc=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  121,
+                        "nombre":  "BabyTV",
+                        "cat":  "infantiles",
+                        "tipo":  "yt",
+                        "canal":  "UCVA9wu4h1lLIPQo9wkJdg7w",
+                        "video":  "G2SefZtFYLg",
+                        "logo":  "https://yt3.googleusercontent.com/lW3IT7ebn6ERFoRoO_4wosanBohzasxXTea3KNKl2DEGZhFhdJP3jEQKEgbtxZg2Vg5IjbAj=s300-c-k-c0x00ffffff-no-rj"
+                    },
+                    {
+                        "num":  122,
+                        "nombre":  "13 Kids",
+                        "cat":  "infantiles",
+                        "tipo":  "hls",
+                        "url":  "https://origin.dpsgo.com/ssai/event/LhHrVtyeQkKZ-Ye_xEU75g/master.m3u8",
+                        "logo":  "https://i.imgur.com/8WJUbSD.png"
+                    }
+                ],
+    "apps":  [
+                 {
+                     "nombre":  "Mercado Play",
+                     "paquete":  "com.mercadolibre.android.mplay_tv",
+                     "color":  "#2d3277",
+                     "nota":  "Gratis: películas y series, con cuenta de Mercado Libre"
+                 },
+                 {
+                     "nombre":  "Pluto TV",
+                     "paquete":  "tv.pluto.android",
+                     "color":  "#1f1f1f",
+                     "nota":  "Gratis: canales de cine, series e infantiles"
+                 },
+                 {
+                     "nombre":  "CINE.AR",
+                     "paquete":  "",
+                     "color":  "#c8102e",
+                     "nota":  "Gratis con registro: cine argentino"
+                 },
+                 {
+                     "nombre":  "YouTube",
+                     "paquete":  "com.google.android.youtube.tv",
+                     "color":  "#d00000",
+                     "nota":  "Gratis: Telefe Noticias en vivo y mucho más"
+                 },
+                 {
+                     "nombre":  "DGO",
+                     "paquete":  "com.directv.dtvlatam",
+                     "color":  "#0a6ebd",
+                     "nota":  "Pago: canales de cable por internet"
+                 },
+                 {
+                     "nombre":  "HBO Max",
+                     "paquete":  "com.wbd.stream",
+                     "color":  "#4b1fa8",
+                     "nota":  "Pago: películas y series de HBO"
+                 },
+                 {
+                     "nombre":  "Disney+",
+                     "paquete":  "com.disney.disneyplus",
+                     "color":  "#0b5c73",
+                     "nota":  "Pago: ESPN solo con el plan Premium"
+                 }
+             ]
+}

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>PEPITO TV</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="pepito" viewBox="0 0 200 200">
+      <path d="M92 56 L66 22 M108 56 L134 22" stroke="#fff6e4" stroke-width="8" stroke-linecap="round" fill="none"/>
+      <circle cx="64" cy="20" r="10" fill="#ff5d4d"/><circle cx="136" cy="20" r="10" fill="#4fd1c5"/>
+      <path d="M66 168 L58 184 M134 168 L142 184" stroke="#d9911a" stroke-width="12" stroke-linecap="round"/>
+      <rect x="20" y="50" width="160" height="122" rx="34" fill="#ffcb45"/>
+      <path d="M20 132 v6 a34 34 0 0 0 34 34 h92 a34 34 0 0 0 34 -34 v-6 a34 34 0 0 1 -34 30 h-92 a34 34 0 0 1 -34 -30 z" fill="#eda926"/>
+      <rect x="36" y="65" width="128" height="88" rx="24" fill="#1c1f5e"/>
+      <ellipse cx="74" cy="98" rx="11" ry="13" fill="#fff6e4"/><ellipse cx="126" cy="98" rx="11" ry="13" fill="#fff6e4"/>
+      <circle cx="77" cy="100" r="6" fill="#1c1f5e"/><circle cx="123" cy="100" r="6" fill="#1c1f5e"/>
+      <path d="M95 101 L109 109 L95 117 Z" fill="#ff5d4d" stroke="#ff5d4d" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M76 124 Q100 148 124 124" stroke="#fff6e4" stroke-width="7" stroke-linecap="round" fill="none"/>
+      <circle cx="57" cy="120" r="7" fill="#ff5d4d" opacity=".55"/><circle cx="143" cy="120" r="7" fill="#ff5d4d" opacity=".55"/>
+    </symbol>
+    <symbol id="pepito-triste" viewBox="0 0 200 200">
+      <path d="M92 56 L58 40 M108 56 L142 40" stroke="#fff6e4" stroke-width="8" stroke-linecap="round" fill="none"/>
+      <circle cx="54" cy="40" r="10" fill="#ff5d4d"/><circle cx="146" cy="40" r="10" fill="#4fd1c5"/>
+      <path d="M66 168 L58 184 M134 168 L142 184" stroke="#d9911a" stroke-width="12" stroke-linecap="round"/>
+      <rect x="20" y="50" width="160" height="122" rx="34" fill="#ffcb45"/>
+      <rect x="36" y="65" width="128" height="88" rx="24" fill="#1c1f5e"/>
+      <path d="M64 100 H84 M116 100 H136" stroke="#fff6e4" stroke-width="7" stroke-linecap="round"/>
+      <path d="M95 101 L109 109 L95 117 Z" fill="#ff5d4d" stroke="#ff5d4d" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M78 138 Q100 120 122 138" stroke="#fff6e4" stroke-width="7" stroke-linecap="round" fill="none"/>
+    </symbol>
+    <symbol id="palabra" viewBox="0 0 450 100">
+      <g fill="none" stroke="#fff6e4" stroke-width="20" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M14 86 V14 H34 a21 21 0 0 1 0 42 H14"/><path d="M132 14 H94 V86 H132 M94 50 H126"/>
+        <path d="M168 86 V14 H188 a21 21 0 0 1 0 42 H168"/><path d="M246 42 V86"/><path d="M278 14 H330 M304 14 V86"/>
+        <circle cx="399" cy="50" r="36"/>
+      </g>
+      <circle cx="246" cy="13" r="12" fill="#ff5d4d"/>
+      <path d="M391 36 L414 50 L391 64 Z" fill="#ffcb45" stroke="#ffcb45" stroke-width="5" stroke-linejoin="round"/>
+    </symbol>
+  </defs>
+</svg>
+
+<div id="guia">
+  <header>
+    <svg class="marca-cara" aria-hidden="true"><use href="#pepito"/></svg>
+    <svg class="marca-palabra" role="img" aria-label="PEPITO TV"><use href="#palabra"/></svg>
+    <span class="marca-tv" aria-hidden="true">TV</span>
+    <time id="reloj"></time>
+  </header>
+  <nav id="categorias" aria-label="Categorías"></nav>
+  <main id="grilla" aria-label="Canales"></main>
+  <footer>
+    <span><kbd>Flechas</kbd> moverse</span>
+    <span><kbd>OK</kbd> ver</span>
+    <span><kbd>Mantener OK</kbd> guardar en favoritos</span>
+    <span><kbd>Números</kbd> ir a un canal</span>
+  </footer>
+</div>
+
+<div id="reproductor" hidden>
+  <div id="video"></div>
+  <div id="escudo"></div>
+  <div id="cargando" class="cartel"><svg aria-hidden="true"><use href="#pepito"/></svg><p>Sintonizando <b id="cargando-nombre"></b></p></div>
+  <div id="sin-senal" class="cartel" hidden>
+    <svg aria-hidden="true"><use href="#pepito-triste"/></svg>
+    <h2>Sin señal</h2>
+    <p id="sin-senal-texto"></p>
+    <div class="botones">
+      <button data-accion="siguiente">Siguiente canal</button>
+      <button data-accion="reintentar">Reintentar</button>
+      <button data-accion="volver">Volver a la guía</button>
+    </div>
+  </div>
+  <div id="banda" hidden>
+    <span id="banda-num"></span>
+    <div class="banda-datos"><b id="banda-nombre"></b><span id="banda-ayuda">Arriba y abajo: cambiar de canal. OK: opciones. Atrás: volver.</span></div>
+    <div class="botones">
+      <button data-accion="favorito" id="banda-fav"></button>
+      <button data-accion="volver">Volver a la guía</button>
+    </div>
+  </div>
+</div>
+
+<div id="marcado" hidden></div>
+<div id="aviso" role="status" hidden></div>
+
+<script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.20/dist/hls.min.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

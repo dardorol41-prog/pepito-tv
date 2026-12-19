@@ -1,0 +1,83 @@
+/* Todo se mide en rem y 1rem = 1/96 del ancho: se ve igual en cualquier tele. */
+:root {
+  --noche: #12143d;
+  --panel: #1c1f5e;
+  --panel-claro: #2b2f8f;
+  --crema: #fff6e4;
+  --lila: #c9ccff;
+  --mango: #ffcb45;
+  --coral: #ff5d4d;
+}
+* { box-sizing: border-box; margin: 0; }
+html { font-size: 9px; font-size: max(9px, calc(100vw / 96)); }
+body { background: var(--noche); color: var(--crema); font-family: "Baloo 2", "Segoe UI", Roboto, sans-serif; font-weight: 500; overflow: hidden; height: 100vh; }
+button { font: inherit; color: inherit; border: 0; background: none; cursor: pointer; text-align: left; }
+[hidden] { display: none !important; }
+
+/* ---------- Guía ---------- */
+#guia { height: 100vh; display: grid; grid-template-columns: 20rem 1fr; grid-template-rows: 7.5rem 1fr 4rem; padding: 0 2.5rem; }
+header { grid-column: 1 / -1; display: flex; align-items: center; }
+.marca-cara { width: 5.6rem; height: 5.6rem; margin-right: 1rem; }
+.marca-palabra { width: 14.4rem; height: 3.2rem; }
+.marca-tv { background: var(--mango); color: var(--panel); font-weight: 700; font-size: 1.7rem; line-height: 1; padding: .55rem .8rem .35rem; border-radius: .6rem; margin-left: 1rem; }
+#reloj { margin-left: auto; font-size: 2.2rem; color: var(--lila); font-variant-numeric: tabular-nums; }
+
+#categorias { display: flex; flex-direction: column; padding-right: 2rem; overflow-y: auto; scrollbar-width: none; }
+#categorias::-webkit-scrollbar { display: none; }
+#categorias button { flex: none; font-size: 1.75rem; line-height: 1.2; padding: .85rem 1.2rem .65rem; margin-bottom: .35rem; border-radius: 1rem; color: var(--lila); outline: none; }
+#categorias button.activa { background: var(--panel); color: var(--crema); }
+#categorias button:focus { background: var(--mango); color: var(--panel); font-weight: 700; }
+
+#grilla { overflow-y: auto; scrollbar-width: none; padding: .6rem; display: grid; grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); grid-gap: 1.5rem; align-content: start; }
+#grilla::-webkit-scrollbar { display: none; }
+.canal { position: relative; display: block; outline: none; border-radius: 1.2rem; padding: .4rem; scroll-margin: 1.5rem; min-width: 0; }
+.placa { position: relative; height: 8.4rem; border-radius: .9rem; background: var(--panel); display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.placa.clara { background: #f4efe4; }
+.placa img { max-width: 78%; max-height: 72%; object-fit: contain; }
+.placa.avatar img { width: 6.6rem; height: 6.6rem; max-width: none; max-height: none; border-radius: 1.1rem; }
+.iniciales { font-size: 2.6rem; font-weight: 700; color: var(--mango); text-align: center; line-height: 1.1; padding: 0 .6rem; }
+.pie { display: flex; align-items: baseline; padding: .55rem .3rem 0; font-size: 1.4rem; line-height: 1.25; }
+.num { color: var(--mango); margin-right: .6rem; font-variant-numeric: tabular-nums; }
+.nombre { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.estrella { position: absolute; top: .5rem; right: .7rem; color: var(--mango); font-size: 1.9rem; line-height: 1; text-shadow: 0 0 .3rem #12143d, 0 0 .3rem #12143d; }
+.caido .placa img, .caido .iniciales { opacity: .28; }
+.caido .placa::after { content: "Sin señal"; position: absolute; left: 0; right: 0; bottom: 0; background: var(--coral); color: #2a0703; font-size: 1.2rem; font-weight: 700; line-height: 1; padding: .5rem 0 .35rem; text-align: center; }
+.canal:focus { background: var(--mango); color: var(--panel); }
+.canal:focus .num { color: var(--panel); }
+.canal:focus .nombre { font-weight: 700; }
+.app { grid-column: span 2; display: flex; align-items: center; background: var(--panel); padding: 1.4rem; }
+.app .insignia { flex: none; width: 8rem; height: 6rem; border-radius: .9rem; display: flex; align-items: center; justify-content: center; text-align: center; font-size: 1.6rem; line-height: 1.1; font-weight: 700; color: #fff; margin-right: 1.4rem; }
+.app small { display: block; font-size: 1.3rem; line-height: 1.3; color: var(--lila); }
+.app b { font-size: 1.7rem; line-height: 1.2; }
+.app:focus small { color: var(--panel); }
+.vacio { grid-column: 1 / -1; font-size: 1.8rem; line-height: 1.45; color: var(--lila); max-width: 44rem; padding: 3rem 1rem; }
+.vacio b { color: var(--crema); }
+
+footer { grid-column: 1 / -1; display: flex; align-items: center; font-size: 1.25rem; color: var(--lila); }
+footer span { margin-right: 2.4rem; }
+kbd { font: inherit; font-weight: 700; color: var(--crema); margin-right: .3rem; }
+
+/* ---------- Reproductor ---------- */
+#reproductor { position: fixed; top: 0; right: 0; bottom: 0; left: 0; background: #000; }
+#video, #video > *, #escudo { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+#video { pointer-events: none; }
+.cartel { position: absolute; top: 0; right: 0; bottom: 0; left: 0; background: var(--noche); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; font-size: 2rem; color: var(--lila); }
+.cartel svg { width: 15rem; height: 15rem; margin-bottom: 1.5rem; }
+.cartel b { color: var(--crema); }
+.cartel h2 { font-size: 4rem; line-height: 1.1; color: var(--crema); }
+.cartel p { max-width: 50rem; line-height: 1.4; }
+#cargando svg { animation: bailar 1s ease-in-out infinite alternate; transform-origin: 50% 90%; }
+@keyframes bailar { from { transform: rotate(-5deg); } to { transform: rotate(5deg); } }
+@media (prefers-reduced-motion: reduce) { #cargando svg { animation: none; } }
+.botones { display: flex; }
+.cartel .botones { margin-top: 2.5rem; }
+.botones button { font-size: 1.6rem; line-height: 1; padding: 1.15rem 1.8rem .95rem; border-radius: 1rem; background: var(--panel-claro); color: var(--crema); margin: 0 .5rem; outline: none; white-space: nowrap; }
+.botones button:focus { background: var(--mango); color: var(--panel); font-weight: 700; }
+#banda { position: absolute; left: 2.5rem; right: 2.5rem; bottom: 2.5rem; background: var(--noche); border-radius: 1.6rem; padding: 1.5rem 2rem; display: flex; align-items: center; }
+#banda-num { font-size: 4.4rem; line-height: 1; font-weight: 700; color: var(--mango); margin-right: 2rem; padding-top: .5rem; }
+.banda-datos { flex: 1; min-width: 0; }
+.banda-datos b { display: block; font-size: 2.4rem; line-height: 1.15; font-weight: 700; }
+.banda-datos span { font-size: 1.35rem; color: var(--lila); }
+
+#marcado { position: fixed; top: 2.5rem; right: 2.5rem; background: var(--mango); color: var(--panel); font-size: 4.4rem; font-weight: 700; line-height: 1; padding: 1.2rem 2rem .7rem; border-radius: 1.2rem; }
+#aviso { position: fixed; left: 50%; bottom: 6rem; transform: translateX(-50%); background: var(--crema); color: var(--panel); font-size: 1.7rem; font-weight: 700; line-height: 1.3; padding: 1.1rem 2rem .9rem; border-radius: 1.2rem; max-width: 70rem; text-align: center; }
