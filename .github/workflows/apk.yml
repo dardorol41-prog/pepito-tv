@@ -1,0 +1,39 @@
+name: Fabricar PEPITO TV
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/apk.yml'
+      - 'android/**'
+      - 'pepito-tv/**'
+      - '!pepito-tv/canales.json' # cambiar canales no necesita un APK nuevo
+
+permissions:
+  contents: write
+
+concurrency:
+  group: apk
+  cancel-in-progress: true
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Fabricar el APK
+        run: bash android/armar.sh
+        env:
+          LISTA_URL: https://raw.githubusercontent.com/${{ github.repository }}/main/pepito-tv/canales.json
+          FIRMA_BASE64: ${{ secrets.FIRMA_BASE64 }}
+          FIRMA_CLAVE: ${{ secrets.FIRMA_CLAVE }}
+      - name: Publicar para descargar
+        run: gh release create "v1.${{ github.run_number }}" PEPITO-TV.apk --target "$GITHUB_SHA" --title "PEPITO TV 1.${{ github.run_number }}" --notes "App para Android TV."
+        env:
+          GH_TOKEN: ${{ github.token }}
